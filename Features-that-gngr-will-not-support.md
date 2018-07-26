@@ -14,6 +14,7 @@ These features are good to have sometimes, but have fingerprinting potential. Th
 * WebGL
 * WebRTC
 * Canvas
+* AudioContext (See [AudioContext fingerprinting demo](https://audiofingerprint.openwpm.com/))
 * KeyboardEvent.code (can be misused for fingerprinting keyboard).
 * [window.opener](https://dev.to/ben/the-targetblank-vulnerability-by-example)
 
