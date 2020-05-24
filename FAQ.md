@@ -2,7 +2,7 @@
 
 ## Why Java?
 * Only cross-platform high-level language with a fully-functional GUI library (AWT + Swing).
-* Automatic memory management and resource management.
+* Automatic memory management and resource management. Note: [70% of security bugs in Chrome are memory safety issues](https://www.zdnet.com/article/chrome-70-of-all-security-bugs-are-memory-safety-issues/).
 * Strongly and Statically typed.
 * Runtime Sandboxing, via the Security Manager.
 * Good performance for long running applications such as a browser.
